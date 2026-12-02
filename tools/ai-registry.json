@@ -3,6 +3,7 @@
   "tools": [
     { "name": "claude", "detect": { "dirs": ["~/.claude"], "cmds": ["claude"] }, "shadow": "~/.claude/CLAUDE.md" },
     { "name": "codex", "detect": { "dirs": ["~/.codex"], "cmds": ["codex"] }, "shadow": "~/.codex/AGENTS.md" },
+    { "name": "kimi", "detect": { "dirs": ["~/.kimi", "~/.kimi-code"], "cmds": ["kimi"] }, "shadow": "~/.kimi/AGENTS.md", "_备注": "本机数据根 ~/.kimi（官方新版默认 ~/.kimi-code，可 KIMI_CODE_HOME 改）；全局 AGENTS.md 可选，原生读项目 AGENTS.md" },
     { "name": "gemini", "detect": { "dirs": ["~/.gemini"], "cmds": ["gemini"] }, "shadow": "~/.gemini/GEMINI.md" }
   ],
   "project_files": [

@@ -29,7 +29,9 @@ for t in $TARGETS; do
     fi
   else
     mkdir -p "${t:h}"
+    # 写前备份：留上一版影子（.prev），防母版误改同步后无物可回滚
+    [ -f "$t" ] && cp "$t" "$t.prev"
     echo "$STRIPPED" > "$t"
-    echo "✓ 已同步 $t（$(echo "$STRIPPED" | wc -l | tr -d ' ') 行）"
+    echo "✓ 已同步 $t（$(echo "$STRIPPED" | wc -l | tr -d ' ') 行，旧版存 $t.prev）"
   fi
 done
