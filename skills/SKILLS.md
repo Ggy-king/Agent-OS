@@ -19,7 +19,7 @@
 | skill | 状态 | 触发方式 | 一句话 | 详情 |
 |---|---|---|---|---|
 | grill-me（拷问我） | ✅ 立即可用 | 点名："grill me"/"拷问我" | 动手前让 AI 反向拷问你，治"需求没想清楚就瞎写" | [grill-me.md](grill-me.md) |
-| 抖音转文案免费方案 | ✅ 已装可用（2026-11-17 实测；⚠ 只用 brew python3.12，**禁止 pip install**） | 点名："抖音转文案" | 抖音链接→本地转写文案，全免费（yt-dlp+faster-whisper） | [douyin-free.md](douyin-free.md) |
+| 抖音转文案 | ✅ 已装可用（2026-11-17 实测；⚠ 只用 brew python3.12，**禁止 pip install**） | 点名："抖音转文案" | 抖音链接→本地转写文案，全免费（yt-dlp+faster-whisper）。**文档 douyin.md + 脚本 douyin2text.py 配对使用：必须先读文档运行协议再跑脚本** | [douyin.md](douyin.md) + [douyin2text.py](douyin2text.py) |
 | karpathy 四原则 | ✅ 已装（原文入库 2026-11-17） | 编码任务默认遵守/点名 | 治 AI 编码通病：瞎猜/过度设计/顺手乱改/无验证标准（97.8k 星） | [karpathy.md](karpathy.md) |
 | markitdown（微软开源） | ✅ 已装实测（xlsx→md 表格无损，2026-11-17） | 点名："把 xx 转成 md" | Word/PDF/PPT/Excel 一键转 Markdown，喂 AI 前先转 | `pip install 'markitdown[xlsx,pdf,docx]'` 后命令 `markitdown <文件>`（装在哪台机器路径各异） |
 | 换机适配（库级流程） | ✅ 已建（2026-11-18） | 换新电脑后点名："跑换机适配" | 一次性把全库 skill 逐个探测/实测/回写台账，适配新机器——改一次全库干净 | [换机适配.md](换机适配.md) |

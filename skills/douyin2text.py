@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """douyin2text —— 抖音/社媒链接 → 文案（免费本地管线：yt-dlp + faster-whisper）
+⚡ 运行前必读同目录 douyin.md 的【运行协议】：有运行记录=直接照记录跑+禁装依赖；
+   无记录=跑完把命令/环境/坑追加进台账。抖音 skill 只有这一套（本文档+本脚本），
+   不存在第二个方案，跑不通按协议报错给用户。
 用法：python3 douyin2text.py <抖音分享链接或任意视频链接> [--model small]
 依赖（已装）：ffmpeg(brew)、yt-dlp(python3.12)、faster-whisper(pip --user)
 下载三通道：①yt-dlp 直下 ②借浏览器 cookie ③分享页解析（yt-dlp 的
@@ -11,7 +14,7 @@ os.environ.setdefault('HF_ENDPOINT', 'https://hf-mirror.com')  # HuggingFace 国
 
 def _ensure_env():
     """转写依赖自检：缺了就自动切到实战验证过的 brew python3.12 重启自己。
-    红线：本机依赖已全部就绪（见 skills/douyin-free.md），禁止 pip install。"""
+    红线：本机依赖已全部就绪（见 skills/douyin.md），禁止 pip install。"""
     try:
         import faster_whisper  # noqa: F401
         return
